@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caio - Redes de Computadores</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>Caio</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#interesses">Interesses</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <img src="profile.jpeg" alt="Foto de Caio" />
+    <div>
+      <h2>Sobre mim</h2>
+      <p>Olá! Meu nome é Caio e sou apaixonado por redes de computadores. Gosto de explorar novas tecnologias, conectar sistemas e entender como a comunicação digital transforma o mundo.</p>
+    </div>
+  </section>
+
+  <section id="interesses">
+    <h2>Meus Interesses</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Redes de Computadores</h3>
+        <p>Estudo protocolos, segurança e infraestrutura de redes.</p>
+      </div>
+      <div class="card">
+        <h3>Projetos Pi</h3>
+        <p>Automatizações e servidores caseiros com dispositivos compactos.</p>
+      </div>
+      <div class="card">
+        <h3>Jogos Online</h3>
+        <p>Além de diversão, analiso o desempenho de redes em tempo real.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <form id="form-contato">
+      <label>Nome:<input type="text" id="nome" /></label>
+      <span class="erro" id="erro-nome"></span>
+
+      <label>E-mail:<input type="email" id="email" /></label>
+      <span class="erro" id="erro-email"></span>
+
+      <label>Mensagem:<textarea id="mensagem"></textarea></label>
+      <span class="erro" id="erro-mensagem"></span>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p id="mensagem-sucesso"></p>
+    <p>📧 caio@email.com | 📱 (99) 99999-9999 | 🔗 @caio.tech</p>
+  </footer>
+
+  <button id="topo">⬆️ Voltar ao topo</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
